@@ -35,12 +35,9 @@ Other work:
 
 ## Contact
 
-- Blog: [mirone.me](https://mirone.me)
-- E-mail: <Saul-Mirone@outlook.com>
-- Twitter: [@mirone_saul](https://twitter.com/mirone_saul)
-- Mastodon: [@mironesaul@mas.to](https://mas.to/@mironesaul)
+I'm available for consulting and contract work on ProseMirror, Milkdown, and editor architecture.
 
-I am open for ProseMirror and Milkdown consulting and contracts.
+[Blog](https://mirone.me) · [Email](mailto:Saul-Mirone@outlook.com) · [X](https://x.com/mirone_saul) · [Mastodon](https://mas.to/@mironesaul)
 
 ## Sponsors
 
