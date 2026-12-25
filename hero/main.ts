@@ -4,11 +4,11 @@ import '@milkdown/crepe/theme/common/style.css'
 
 const dark = new URLSearchParams(location.search).get('theme') === 'dark'
 if (dark) {
-  await import('@milkdown/crepe/theme/frame-dark.css')
+  await import('@milkdown/crepe/theme/nord-dark.css')
   document.documentElement.style.setProperty('--pointer-fill', '#fff')
   document.documentElement.style.setProperty('--pointer-line', '#111')
 } else {
-  await import('@milkdown/crepe/theme/frame.css')
+  await import('@milkdown/crepe/theme/nord.css')
 }
 
 const content = `# Writing with a machine
