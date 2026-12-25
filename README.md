@@ -5,6 +5,8 @@
 
 I'm Mirone. I build editors.
 
+I created Milkdown and previously led the editor team at AFFiNE.
+
 For years, I've been thinking about how people interact with editors.
 Lately, I've been thinking about how people interact with AI through them.
 
