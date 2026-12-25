@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="An editor with one document. A person and an AI are in it together. The AI selects a phrase and adds a comment. The person strikes out a sentence. The AI suggests a new sentence, and the person keeps it or discards it.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.gif">
+  <img src="./assets/hero-light.gif" width="100%" alt="A recording of the Milkdown editor. A person selects a sentence and asks the AI to make it shorter. The AI writes into the document. The editor shows each change, and the person accepts one change and rejects the other.">
 </picture>
 
 I am Mirone. I build editors.
@@ -9,8 +9,6 @@ For many years, I thought about the editor itself.
 Now I think about how people and AI interact through the editor.
 
 ## Questions
-
-The numbers agree with the numbers in the picture.
 
 1. Can the editor become a workspace that people and AI share?
 2. Can AI speak to people through the usual actions of an editor: to select, to annotate, to change?
