@@ -1,25 +1,21 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="The editor is where humans and AI meet. A document that a person and a model edit together: the model streams a change, the person comments on it and then accepts or rejects it.">
+  <img src="./assets/hero-light.svg" width="100%" alt="An editor with one document. A person and an AI are in it together. The AI selects a phrase and adds a comment. The person strikes out a sentence. The AI suggests a new sentence, and the person keeps it or discards it.">
 </picture>
 
 I am Mirone. I build editors.
 
-For many years, my question was how to make a good editor.
-Now my question is different:
-**how do a person and a model work on the same document?**
+For many years, I thought about the editor itself.
+Now I think about how people and AI interact through the editor.
 
-## The loop
+## Questions
 
-I build each step of this work as a part of the editor.
+The numbers agree with the numbers in the picture.
 
-| Step | What occurs | Where I build it |
-| :--- | :--- | :--- |
-| **Stream** | The model writes into the document. You see the text while the model writes it. | [`@milkdown/plugin-streaming`](https://github.com/Milkdown/milkdown/tree/main/packages/plugins/plugin-streaming) |
-| **Review** | The editor shows each change as a diff. You accept or reject each change. | [`@milkdown/plugin-diff`](https://github.com/Milkdown/milkdown/tree/main/packages/plugins/plugin-diff) |
-| **Annotate** | You edit the plan of an agent and attach comments to it before you approve it. | [milkplan](https://github.com/Saul-Mirone/milkplan) |
-
-Read more: [AI Editing in Milkdown](https://milkdown.dev/blog/ai-editing-in-milkdown).
+1. Can the editor become a workspace that people and AI share?
+2. Can AI speak to people through the usual actions of an editor: to select, to annotate, to change?
+3. Can people show their intent when they work directly on the content, and depend less on prompts?
+4. When people and AI create together, how do people keep their control and their creativity?
 
 ## Projects
 
