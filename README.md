@@ -3,10 +3,10 @@
   <img src="./assets/hero-light.gif" width="100%" alt="A recording of the Milkdown editor. A person selects a sentence and asks the AI to make it shorter. The AI writes into the document. The editor shows each change, and the person accepts one change and rejects the other.">
 </picture>
 
-I am Mirone. I build editors.
+I'm Mirone. I build editors.
 
-For many years, I thought about the editor itself.
-Now I think about how people and AI interact through the editor.
+For years, I've been thinking about how people interact with editors.
+Lately, I've been thinking about how people interact with AI through them.
 
 ## Questions
 
