@@ -15,17 +15,20 @@ Lately, I've been thinking about how people interact with AI through them.
 - Can we express intent by editing instead of prompting?
 - How do we preserve human agency and creativity when writing with AI?
 
-## Projects
+## Selected work
 
-| Project | Description |
-| :--- | :--- |
-| [**Milkdown**](https://github.com/Milkdown/milkdown) | A plugin-driven WYSIWYG markdown editor framework. |
-| [**milkplan**](https://github.com/Saul-Mirone/milkplan) | Review, edit and annotate Claude Code plans in a Milkdown editor. |
-| [**ProseMirror Adapter**](https://github.com/Saul-Mirone/prosemirror-adapter) | Create ProseMirror node views with modern UI frameworks. |
-| [**Milkdown for VS Code**](https://github.com/Milkdown/vscode) | Edit markdown in a WYSIWYG editor in VS Code. |
+**[Milkdown](https://github.com/Milkdown/milkdown)** · Creator\
+A plugin-driven framework for building WYSIWYG Markdown editors.
 
-Earlier work:
-[AFFiNE](https://github.com/toeverything/AFFiNE),
+**[AFFiNE](https://github.com/toeverything/AFFiNE)** · Former Editor Team Lead\
+Led the editor team at AFFiNE, an open-source workspace combining documents, whiteboards, and databases.
+
+**[milkplan](https://github.com/Saul-Mirone/milkplan)** · Creator\
+An experiment in human–AI collaboration through direct editing and annotation of AI-generated plans.
+
+Other work:
+[ProseMirror Adapter](https://github.com/Saul-Mirone/prosemirror-adapter),
+[Milkdown for VS Code](https://github.com/Milkdown/vscode),
 [Homura](https://github.com/Saul-Mirone/homura).
 
 ## Contact
