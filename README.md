@@ -26,7 +26,7 @@ A plugin-driven framework for building WYSIWYG Markdown editors.
 Led the editor team of 6–8 people at AFFiNE, an open-source workspace combining documents, whiteboards, and databases.
 
 **[milkplan](https://github.com/Saul-Mirone/milkplan)** · Creator\
-An experiment in human–AI collaboration through direct editing and annotation of AI-generated plans.
+An experiment in human–AI collaboration. Edit and annotate Claude Code's plans before execution.
 
 Other work:
 [ProseMirror Adapter](https://github.com/Saul-Mirone/prosemirror-adapter),
