@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 308" width="840" height="308" role="img" aria-labelledby="t d">
+  <title id="t">The editor is where humans and AI meet.</title>
+  <desc id="d">A document that a person and a model edit together. The model streams a suggested change. The person comments on the text and then accepts or rejects the change.</desc>
+  <style>
+    svg{--ink:#f0f6fc;--muted:#9198a1;--card:#161b22;--line:#30363d;--body:#e5e9f0;--human:#ebcb8b;--human-bg:#ebcb8b40;--agent:#88c0d0;--flag:#1b1f27;--ins:#a3be8c;--ins-bg:#a3be8c2e;--del:#d98a93;--del-bg:#bf616a33}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .body{font-size:13px;fill:var(--body)}
+    .flag{font-size:10px;font-weight:600;fill:var(--flag)}
+    .blink{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.blink{animation:none}}
+  </style>
+
+  <!-- Statement -->
+  <text class="mono" x="24" y="70" font-size="11" letter-spacing="2.5" fill="var(--muted)">MIRONE</text>
+  <g class="sans" font-size="32" font-weight="700" fill="var(--ink)">
+    <text x="24" y="114">The editor is</text>
+    <text x="24" y="152">where humans</text>
+    <text x="24" y="190">and AI meet.</text>
+  </g>
+  <g class="sans" font-size="14" fill="var(--muted)">
+    <text x="24" y="228">I make Milkdown. Now I work on how</text>
+    <text x="24" y="248">people and models write together.</text>
+  </g>
+
+  <!-- Document -->
+  <rect x="380.5" y="28.5" width="435" height="251" rx="10" fill="var(--card)" stroke="var(--line)"/>
+  <path d="M380.5 60.5h435M380.5 222.5h435" stroke="var(--line)"/>
+  <text class="mono" x="402" y="49" font-size="11" fill="var(--muted)">plan.md</text>
+  <text class="mono" x="794" y="49" font-size="11" fill="var(--muted)" text-anchor="end">review</text>
+
+  <g class="mono body">
+    <text x="402" y="96" font-weight="700" textLength="163.8">## How a change lands</text>
+    <text x="402" y="126" textLength="226.2">1. The model streams a draft.</text>
+
+    <text x="402" y="152" textLength="15.6">2.</text>
+    <rect x="423.4" y="139" width="144.4" height="18" rx="3" fill="var(--del-bg)"/>
+    <text x="425.4" y="152" textLength="140.4" fill="var(--del)" text-decoration="line-through">It saves the file.</text>
+    <rect x="571.6" y="139" width="183.4" height="18" rx="3" fill="var(--ins-bg)"/>
+    <text x="573.6" y="152" textLength="179.4" fill="var(--ins)">You review each change.</text>
+
+    <text x="402" y="178" textLength="46.8">3. You</text>
+    <rect x="454.6" y="165" width="58.6" height="18" rx="3" fill="var(--human-bg)"/>
+    <text x="456.6" y="178" textLength="54.6">comment</text>
+    <text x="519" y="178" textLength="171.6">and the model revises.</text>
+  </g>
+
+  <!-- Model cursor -->
+  <rect class="blink" x="755" y="138" width="2" height="20" fill="var(--agent)"/>
+  <rect x="755" y="123" width="42" height="15" rx="3" fill="var(--agent)"/>
+  <text class="mono flag" x="776" y="134" text-anchor="middle">model</text>
+
+  <!-- Human cursor -->
+  <rect x="513.2" y="164" width="2" height="20" fill="var(--human)"/>
+  <rect x="513.2" y="184" width="48" height="15" rx="3" fill="var(--human)"/>
+  <text class="mono flag" x="537.2" y="195" text-anchor="middle">Mirone</text>
+
+  <!-- Review controls -->
+  <rect x="402" y="239" width="72" height="24" rx="6" fill="var(--ins)"/>
+  <text class="sans" x="438" y="255" font-size="12" font-weight="600" fill="var(--flag)" text-anchor="middle">Accept</text>
+  <rect x="482.5" y="239.5" width="71" height="23" rx="6" fill="none" stroke="var(--line)"/>
+  <text class="sans" x="518" y="255" font-size="12" font-weight="600" fill="var(--body)" text-anchor="middle">Reject</text>
+  <text class="sans" x="794" y="255" font-size="12" fill="var(--muted)" text-anchor="end">1 change · 1 comment</text>
+</svg>

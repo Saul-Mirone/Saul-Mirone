@@ -1,51 +1,50 @@
-# 🌈 Hi, here is Mirone!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="The editor is where humans and AI meet. A document that a person and a model edit together: the model streams a change, the person comments on it and then accepts or rejects it.">
+</picture>
 
-Little things made by me:
+I am Mirone. I build editors.
 
-<table>
-  <tr>
-    <th width="150">Milkdown</th>
-    <th width="150">PMAdapter</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a title="Milkdown" href="https://github.com/Milkdown/milkdown">
-        <img src="https://github.com/Milkdown/milkdown/blob/main/assets/logo.svg" width="100" height="100" alt="milkdown">
-      </a>
-    </td>
-    <td align="center">
-      <a title="Prosemirror Adapter" href="https://github.com/Saul-Mirone/prosemirror-adapter">
-        <img src="https://raw.githubusercontent.com/Saul-Mirone/prosemirror-adapter/main/assets/logo.svg" width="100" height="100" alt="PMAdapter">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <th width="150">AFFiNE</th>
-    <th width="150">Homura</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a title="AFFiNE" href="https://github.com/toeverything/AFFiNE">
-        <img src="https://affine.pro/_nuxt/stable.DXA-0ALj.png" width="100" height="100" alt="VPB">
-      </a>
-    </td>
-    <td align="center">
-      <a title="Homura" href="https://github.com/Saul-Mirone/homura">
-        <img src="https://github.com/Saul-Mirone/homura/blob/main/assets/homura-logo.png" width="100" height="100" alt="homura">
-      </a>
-    </td>
-  </tr>
-</table>
+For many years, my question was how to make a good editor.
+Now my question is different:
+**how do a person and a model work on the same document?**
 
-📫 How to reach me:
-  - 📧E-mail: <Saul-Mirone@outlook.com>
-  - 🐦Twitter: [Mirone](https://twitter.com/mirone_saul)
-  - Ⓜ️Mastodon: [Mirone](https://mas.to/@mironesaul)
+## The loop
 
-🪩 Open for:
-  - Prosemirror/Milkdown consulting
-  - Prosemirror/Milkdown contracts
+I build each step of this work as a part of the editor.
+
+| Step | What occurs | Where I build it |
+| :--- | :--- | :--- |
+| **Stream** | The model writes into the document. You see the text while the model writes it. | [`@milkdown/plugin-streaming`](https://github.com/Milkdown/milkdown/tree/main/packages/plugins/plugin-streaming) |
+| **Review** | The editor shows each change as a diff. You accept or reject each change. | [`@milkdown/plugin-diff`](https://github.com/Milkdown/milkdown/tree/main/packages/plugins/plugin-diff) |
+| **Annotate** | You edit the plan of an agent and attach comments to it before you approve it. | [milkplan](https://github.com/Saul-Mirone/milkplan) |
+
+Read more: [AI Editing in Milkdown](https://milkdown.dev/blog/ai-editing-in-milkdown).
+
+## Projects
+
+| Project | Description |
+| :--- | :--- |
+| [**Milkdown**](https://github.com/Milkdown/milkdown) | A plugin-driven WYSIWYG markdown editor framework. |
+| [**milkplan**](https://github.com/Saul-Mirone/milkplan) | Review, edit and annotate Claude Code plans in a Milkdown editor. |
+| [**ProseMirror Adapter**](https://github.com/Saul-Mirone/prosemirror-adapter) | Create ProseMirror node views with modern UI frameworks. |
+| [**Milkdown for VS Code**](https://github.com/Milkdown/vscode) | Edit markdown in a WYSIWYG editor in VS Code. |
+
+Earlier work:
+[AFFiNE](https://github.com/toeverything/AFFiNE),
+[Homura](https://github.com/Saul-Mirone/homura).
+
+## Contact
+
+- Blog: [mirone.me](https://mirone.me)
+- E-mail: <Saul-Mirone@outlook.com>
+- Twitter: [@mirone_saul](https://twitter.com/mirone_saul)
+- Mastodon: [@mironesaul@mas.to](https://mas.to/@mironesaul)
+
+I am open for ProseMirror and Milkdown consulting and contracts.
+
+## Sponsors
 
 <a href="https://github.com/sponsors/Saul-Mirone">
-  <img src="https://github.com/Saul-Mirone/Saul-Mirone/blob/main/sponsors.svg">
+  <img src="./sponsors.svg" alt="Sponsors of Mirone">
 </a>
