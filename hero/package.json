@@ -1,0 +1,17 @@
+{
+  "name": "profile-hero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "record": "node record.mjs"
+  },
+  "dependencies": {
+    "@milkdown/crepe": "^7.27.0",
+    "@milkdown/kit": "^7.27.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.50.0",
+    "vite": "^6.0.0"
+  }
+}
