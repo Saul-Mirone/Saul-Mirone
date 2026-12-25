@@ -8,12 +8,12 @@ I'm Mirone. I build editors.
 For years, I've been thinking about how people interact with editors.
 Lately, I've been thinking about how people interact with AI through them.
 
-## Questions
+## Questions I'm exploring
 
-1. Can the editor become a workspace that people and AI share?
-2. Can AI speak to people through the usual actions of an editor: to select, to annotate, to change?
-3. Can people show their intent when they work directly on the content, and depend less on prompts?
-4. When people and AI create together, how do people keep their control and their creativity?
+- Can editors become a shared workspace for humans and AI?
+- Can AI communicate through selections, annotations, and edits?
+- Can we express intent by editing instead of prompting?
+- How do we preserve human agency and creativity when writing with AI?
 
 ## Projects
 
