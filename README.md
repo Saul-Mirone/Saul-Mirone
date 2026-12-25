@@ -29,7 +29,7 @@ Led the editor team of 6–8 people at AFFiNE, an open-source workspace combinin
 An experiment in human–AI collaboration. Edit and annotate Claude Code's plans before execution.
 
 Other work:
-[ProseMirror Adapter](https://github.com/Saul-Mirone/prosemirror-adapter),
+[ProseMirror Adapter](https://github.com/prosekit/prosemirror-adapter),
 [Milkdown for VS Code](https://github.com/Milkdown/vscode),
 [Homura](https://github.com/Saul-Mirone/homura).
 
