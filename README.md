@@ -23,7 +23,7 @@ Lately, I've been thinking about how people interact with AI through them.
 A plugin-driven framework for building WYSIWYG Markdown editors.
 
 **[AFFiNE](https://github.com/toeverything/AFFiNE)** · Former Editor Team Lead\
-Led the editor team at AFFiNE, an open-source workspace combining documents, whiteboards, and databases.
+Led the editor team of 6–8 people at AFFiNE, an open-source workspace combining documents, whiteboards, and databases.
 
 **[milkplan](https://github.com/Saul-Mirone/milkplan)** · Creator\
 An experiment in human–AI collaboration through direct editing and annotation of AI-generated plans.
